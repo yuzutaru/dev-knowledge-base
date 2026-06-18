@@ -1,0 +1,20 @@
+{
+    "name": "design-system",
+    "version": "0.0.0",
+    "private": true,
+    "main": "generated/web/componentSpecs.js",
+    "types": "generated/web/componentSpecs.d.ts",
+    "exports": {
+        ".": "./generated/web/componentSpecs.js",
+        "./tokens.css": "./generated/web/tokens.css",
+        "./tailwind.preset": "./generated/web/tailwind.preset.js",
+        "./componentSpecs": "./generated/web/componentSpecs.js"
+    },
+    "scripts": {
+        "build": "node formatters/build.js",
+        "generate:swift": "node formatters/build.js --platform=swift",
+        "generate:kotlin": "node formatters/build.js --platform=kotlin",
+        "generate:web": "node formatters/build.js --platform=web",
+        "lint": "node formatters/validate.js"
+    }
+}

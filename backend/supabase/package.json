@@ -1,0 +1,12 @@
+{
+    "name": "supabase",
+    "private": true,
+    "scripts": {
+        "dev": "supabase start",
+        "stop": "supabase stop",
+        "reset": "supabase db reset",
+        "gen-types": "supabase gen types typescript --local > types.ts",
+        "migration:new": "supabase migration new",
+        "push": "supabase db push"
+    }
+}

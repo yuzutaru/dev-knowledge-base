@@ -1,0 +1,14 @@
+{
+    "name": "FindMyWave-app",
+    "private": true,
+    "packageManager": "pnpm@10.0.0",
+    "scripts": {
+        "build:android": "cd apps/android && ./gradlew assembleDebug",
+        "build:ios": "cd apps/ios && xcodebuild -scheme FindMyWave -sdk iphonesimulator -configuration Debug"
+    },
+    "devDependencies": {
+        "@types/pg": "^8.20.0",
+        "pg": "^8.21.0",
+        "turbo": "^2.9.15"
+    }
+}

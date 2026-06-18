@@ -1,0 +1,6 @@
+{
+  "enabledMcpjsonServers": [
+    "findmywave"
+  ],
+  "enableAllProjectMcpServers": true
+}

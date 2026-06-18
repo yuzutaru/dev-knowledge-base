@@ -1,0 +1,14 @@
+{
+    "name": "api-contract",
+    "scripts": {
+        "generate:kotlin": "openapi-generator-cli generate -i schema.yaml -g kotlin -o generated/kotlin",
+        "generate:swift": "openapi-generator-cli generate -i schema.yaml -g swift5 -o generated/swift",
+        "generate:ts": "openapi-generator-cli generate -i schema.yaml -g typescript-fetch -o generated/typescript",
+        "generate": "npm run generate:kotlin && npm run generate:swift && npm run generate:ts",
+        "lint": "redocly lint schema.yaml"
+    },
+    "devDependencies": {
+        "@openapitools/openapi-generator-cli": "^2.32.0",
+        "@redocly/cli": "^1.25.0"
+    }
+}
